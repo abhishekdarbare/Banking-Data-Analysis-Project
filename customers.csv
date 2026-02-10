@@ -1,0 +1,6 @@
+customer_id,name,age,gender,city,account_type
+1,"Amit Sharma",28,Male,Mumbai,Savings
+2,"Neha Verma",34,Female,Delhi,Current
+3,"Rahul Singh",40,Male,Pune,Savings
+4,"Pooja Patel",25,Female,Ahmedabad,Salary
+5,"Karan Mehta",45,Male,Bangalore,Current

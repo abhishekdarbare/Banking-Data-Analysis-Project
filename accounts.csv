@@ -1,0 +1,6 @@
+account_id,customer_id,balance,branch,open_date,status
+101,1,50000.00,"Mumbai Branch",2021-05-10,Active
+102,2,120000.00,"Delhi Branch",2020-08-15,Active
+103,3,75000.00,"Pune Branch",2019-11-20,Active
+104,4,30000.00,"Ahmedabad Branch",2022-01-05,Active
+105,5,200000.00,"Bangalore Branch",2018-03-12,Active
